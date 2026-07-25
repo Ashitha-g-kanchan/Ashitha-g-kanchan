@@ -38,7 +38,7 @@ Designing intuitive digital experiences with thoughtful visuals and a touch of f
  <a href="ashithakanchan25@gmail.com">
 <img src="https://img.shields.io/badge/Email-F8A8C8?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
----
+
 
 <p align="center">
 <i>🟢 Open to internships — let's build something people actually enjoy using.</i>
