@@ -1,4 +1,4 @@
-<img width="1907" height="912" alt="image" src="https://github.com/user-attachments/assets/014210b9-239a-41dc-a2b4-d435e95b4227" /><img width="735" height="273" alt="download" src="https://github.com/user-attachments/assets/004480c3-865a-4f62-97fa-d32132d70967" />
+<img width="735" height="273" alt="download" src="https://github.com/user-attachments/assets/004480c3-865a-4f62-97fa-d32132d70967" />
 <br>
 <h1 align="center">Hi, I'm Ash 👋</h1> <h3 align="center">Product & Visual Designer · Final-Year CS + Design Student</h3> <p align="center"> I design interfaces people enjoy using and brands people remember — then build just enough front-end to speak the same language as the devs who ship them. </p> <br>
 🎯 About Me
