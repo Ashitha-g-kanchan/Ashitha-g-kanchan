@@ -5,11 +5,11 @@
 <h1 align="center">Hi, I'm Ash 👋</h1>
 
 <h3 align="center">
-Product & Visual Designer • Final-Year CS + Design Student
+UI/UX & Visual Designer • Final-Year CS + Design Student
 </h3>
 
 <p align="center">
-I design interfaces people enjoy using and brands people remember — then build just enough front-end to speak the same language as the devs who ship them.
+Designing intuitive digital experiences with thoughtful visuals and a touch of front-end development.
 </p>
 
 ---
@@ -27,19 +27,17 @@ I design interfaces people enjoy using and brands people remember — then build
 ## 📫 Let's Connect
 
 <p align="left">
-  <a href="#">
-    <img src="https://img.shields.io/badge/Portfolio-111111?style=for-the-badge" />
-  </a>
+ <a href="https://uiux.ashispace.in/">
+<img src="https://img.shields.io/badge/Portfolio-FF4FA3?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-  <a href="#">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<a href="https://www.linkedin.com/in/ashitha-g-kanchan/">
+<img src="https://img.shields.io/badge/LinkedIn-FF78B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <a href="mailto:you@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
+ <a href="ashithakanchan25@gmail.com">
+<img src="https://img.shields.io/badge/Email-F8A8C8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 ---
 
 <p align="center">
