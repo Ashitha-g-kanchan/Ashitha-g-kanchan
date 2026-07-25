@@ -35,7 +35,7 @@ Designing intuitive digital experiences with thoughtful visuals and a touch of f
 <img src="https://img.shields.io/badge/LinkedIn-FF78B2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
- <a href="ashithakanchan25@gmail.com">
+ <a href="mailto:ashitakanchan25@gmail.com">
 <img src="https://img.shields.io/badge/Email-F8A8C8?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
