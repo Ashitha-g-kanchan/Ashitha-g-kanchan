@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/004480c3-865a-4f62-97fa-d32132d70967" width="735" alt="Banner">
+  <img src="[https://github.com/user-attachments/assets/004480c3-865a-4f62-97fa-d32132d70967](https://github.com/user-attachments/assets/cc9fcf93-b78f-4305-8073-fcd34674e549)" width="736" height="414" alt="download (5)">
 </p>
 
 <h1 align="center">Hi, I'm Ash 👋</h1>
